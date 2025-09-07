@@ -4,7 +4,7 @@ import { Stack } from 'expo-router';
 import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
 import { useEffect } from 'react';
-import 'react-native-reanimated/lib/reanimated2/core/plugins/commonObjects';
+
 import { useColorScheme } from 'react-native';
 import { databaseService } from '../services/database';
 
