@@ -14,7 +14,7 @@ import { BarCodeScanner, BarCodeEvent } from 'expo-barcode-scanner';
 import * as Haptics from 'expo-haptics';
 import { Ionicons } from '@expo/vector-icons';
 import { router } from 'expo-router';
-import { databaseService, Product } from '../../services/database-legacy';
+import { databaseService, Product } from '../../services/database-storage';
 
 const { width, height } = Dimensions.get('window');
 

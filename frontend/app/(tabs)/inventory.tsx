@@ -13,7 +13,7 @@ import {
 } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { router } from 'expo-router';
-import { databaseService, Product } from '../../services/database-legacy';
+import { databaseService, Product } from '../../services/database-storage';
 
 export default function InventoryScreen() {
   const [products, setProducts] = useState<Product[]>([]);

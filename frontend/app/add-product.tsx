@@ -15,7 +15,7 @@ import {
 import { Ionicons } from '@expo/vector-icons';
 import { router, useLocalSearchParams } from 'expo-router';
 import * as ImagePicker from 'expo-image-picker';
-import { databaseService } from '../services/database-legacy';
+import { databaseService } from '../services/database-storage';
 
 export default function AddProductScreen() {
   const params = useLocalSearchParams();

@@ -13,7 +13,7 @@ import {
 import { Ionicons } from '@expo/vector-icons';
 import { LineChart } from 'react-native-gifted-charts';
 import { router } from 'expo-router';
-import { databaseService, Product, CustomerRequest } from '../../services/database-legacy';
+import { databaseService, Product, CustomerRequest } from '../../services/database-storage';
 
 interface SalesData {
   value: number;
