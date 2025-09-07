@@ -593,4 +593,18 @@ const styles = StyleSheet.create({
     fontSize: 16,
     fontWeight: 'bold',
   },
+  chartPlaceholder: {
+    padding: 20,
+    alignItems: 'center',
+  },
+  chartPlaceholderText: {
+    color: '#888',
+    fontSize: 14,
+    marginBottom: 15,
+  },
+  salesItem: {
+    color: 'white',
+    fontSize: 14,
+    marginBottom: 5,
+  },
 });
