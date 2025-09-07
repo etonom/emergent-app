@@ -327,22 +327,16 @@ export default function AnalyticsScreen() {
         {dailySales.length > 0 && (
           <View style={styles.chartCard}>
             <Text style={styles.cardTitle}>Daily Sales (Last 7 Days)</Text>
-            <LineChart
-              data={dailySales}
-              width={300}
-              height={200}
-              color="#007AFF"
-              thickness={3}
-              dataPointsColor="#007AFF"
-              hideAxesAndRules={false}
-              yAxisColor="#333"
-              xAxisColor="#333"
-              yAxisTextStyle={{ color: '#888' }}
-              xAxisLabelTextStyle={{ color: '#888' }}
-              backgroundColor="#1a1a1a"
-              animateOnDataChange
-              animationDuration={1000}
-            />
+            <View style={styles.chartPlaceholder}>
+              <Text style={styles.chartPlaceholderText}>
+                Sales data available for {dailySales.length} days
+              </Text>
+              {dailySales.map((item, index) => (
+                <Text key={index} style={styles.salesItem}>
+                  {item.label}: ${item.value.toFixed(2)}
+                </Text>
+              ))}
+            </View>
           </View>
         )}
 
