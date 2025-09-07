@@ -134,7 +134,7 @@ export default function InventoryScreen() {
             <Image
               source={{ uri: item.image_uri }}
               style={styles.productImage}
-              defaultSource={require('../../assets/images/placeholder.png')}
+              defaultSource={require('../../assets/images/icon.png')}
             />
           ) : (
             <View style={styles.placeholderImage}>
