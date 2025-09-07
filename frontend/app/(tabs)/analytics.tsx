@@ -11,7 +11,7 @@ import {
   FlatList,
 } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
-import { LineChart } from 'react-native-gifted-charts';
+// Charts temporarily disabled
 import { router } from 'expo-router';
 import { databaseService, Product, CustomerRequest } from '../../services/database-storage';
 
