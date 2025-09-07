@@ -32,7 +32,7 @@ class DatabaseService {
 
   async init() {
     try {
-      this.db = await SQLite.openDatabaseAsync('inventory.db');
+      this.db = SQLite.openDatabase('inventory.db');
       await this.createTables();
       await this.createIndexes();
       console.log('Database initialized successfully');
